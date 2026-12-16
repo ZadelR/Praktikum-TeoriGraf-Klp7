@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Praktikum Teori Graf - Kelompok 7
 
 ## Anggota Kelompok
@@ -70,8 +69,6 @@ Visualisasi Tree:
 ---
 
 ## Praktikum 2 — Knight's Tour (`theKnight'sTour.py`)
-*(Dokumentasi alur penggunaan, input, dan output akan ditambahkan setelah kode Praktikum 2 selesai diperbarui.)*
 =======
-# Praktikum Teori Graf KLP 7
-Praktikum 1 ( TG 02 - Tree) dan Praktikum 2 (TG 03 - Traversal) Kelompok 7
->>>>>>> e4a7a48c10dea3fcb3b1e59a220fd7281fdf60ee
+
+
